@@ -4475,12 +4475,12 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/ingenerator/cloud-tasks-wrapper.git",
-                    "reference": "9d07f626b981674e5fc1e3db93588268042a3c79"
+                    "reference": "96801bb60ab1cc133ae950e2130158a7e0338c56"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/ingenerator/cloud-tasks-wrapper/zipball/9d07f626b981674e5fc1e3db93588268042a3c79",
-                    "reference": "9d07f626b981674e5fc1e3db93588268042a3c79",
+                    "url": "https://api.github.com/repos/ingenerator/cloud-tasks-wrapper/zipball/96801bb60ab1cc133ae950e2130158a7e0338c56",
+                    "reference": "96801bb60ab1cc133ae950e2130158a7e0338c56",
                     "shasum": ""
                 },
                 "require": {
@@ -4488,7 +4488,7 @@
                     "google/cloud-tasks": "^2.0",
                     "google/gax": "^1.29.1",
                     "google/protobuf": "^v5.34",
-                    "ingenerator/oidc-token-verifier": "dev-maint-constraints as 2.0@dev",
+                    "ingenerator/oidc-token-verifier": "^2.0",
                     "ingenerator/php-utils": "^3.0",
                     "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
                     "psr/http-message": "^2.0"
@@ -4501,7 +4501,7 @@
                     "phpunit/phpunit": "^13.4",
                     "rector/rector": "2.8.5"
                 },
-                "time": "2026-11-25T12:16:34+00:00",
+                "time": "2026-11-30T20:09:34+00:00",
                 "type": "library",
                 "autoload": {
                     "psr-4": {
