@@ -1,8 +1,8 @@
 {
     "packages": [],
     "includes": {
-        "include/all$904f82c8c4d770eb0b15dd568f6b56a0838dbf89.json": {
-            "sha1": "904f82c8c4d770eb0b15dd568f6b56a0838dbf89"
+        "include/all$bd68978b43b58077ddf99fd6e4ad0d66d3fbc268.json": {
+            "sha1": "bd68978b43b58077ddf99fd6e4ad0d66d3fbc268"
         }
     },
     "metadata-url": "/p2/%package%.json",
@@ -10,8 +10,6 @@
         "blueimp/jquery-file-upload",
         "dangrossman/bootstrap-daterangepicker",
         "derek-watson/jsuri",
-        "ingenerator/chrome-mink-driver",
-        "ingenerator/cloud-tasks-wrapper",
         "ingenerator/content-snippets",
         "ingenerator/form",
         "ingenerator/image-processing",
@@ -24,7 +22,6 @@
         "ingenerator/warden-persistence-doctrine",
         "ingenerator/warden-ui-kohana",
         "mailcheck/mailcheck",
-        "makeusabrew/bootbox",
         "markgx/jquery-check-all",
         "mohsen1/json-formatter-js",
         "nostalgiaz/bootstrap-switch",
